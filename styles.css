@@ -238,20 +238,6 @@ h2.page-title {
   color: var(--muted);
 }
 
-.section.jmp h3 {
-  font-size: 0.8rem;
-}
-
-.section.jmp .title {
-  font-size: 1.2rem;
-  line-height: 1.35;
-}
-
-.section.jmp .detail,
-.section.jmp .status {
-  font-size: 1.12rem;
-}
-
 .entry {
   margin: 0 0 1.15rem;
 }
