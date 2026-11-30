@@ -297,6 +297,7 @@ h2.page-title {
 .status {
   margin: 0.2rem 0 0;
   color: var(--status);
+  font-size: 0.98rem;
   font-weight: 400;
 }
 
