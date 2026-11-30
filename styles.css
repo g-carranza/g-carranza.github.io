@@ -303,7 +303,7 @@ h2.page-title {
 .status a {
   color: inherit;
   font-size: inherit;
-  font-style: italic;
+  font-style: normal;
   font-weight: inherit;
   text-decoration: none;
 }
